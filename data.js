@@ -7,7 +7,7 @@ const vaundyArenaTimes = {
 
 const calendarEvents = (window.__CONCERT_EVENT_CHUNKS || [])
   .flat()
-  .filter((event) => event.date >= "2026-11-03" && event.date <= "2027-11-03")
+  .filter((event) => event.date >= "2026-11-27" && event.date <= "2027-11-27")
   .map((event) => {
     if (event.artist === "YOASOBI" && event.date <= "2026-12-06") {
       return {

@@ -91,6 +91,16 @@ window.__CONCERT_EVENT_CHUNKS.push([
   }))
 ]);
 
+window.__CONCERT_EVENT_CHUNKS.push([
+  { artist: "あいみょん", title: "AIMYON 10th anniversary LIVE 2026「、、、」IN 日本武道館", date: "2026-11-30", open: "17:30", start: "18:30", region: "東京", city: "千代田", venue: "日本武道館", status: "一般发售已开始；官方 Trade 同时开放，以来源页余票为准", ticketPhase: "一般发售 / 官方Trade", confidence: "official", source: "https://www.aimyong.net/feature/tententen_budokan" },
+  { artist: "あいみょん", title: "AIMYON 10th anniversary LIVE 2026「、、、」IN 日本武道館", date: "2026-12-01", open: "17:30", start: "18:30", region: "東京", city: "千代田", venue: "日本武道館", status: "一般发售已开始；官方 Trade 同时开放，以来源页余票为准", ticketPhase: "一般发售 / 官方Trade", confidence: "official", source: "https://www.aimyong.net/feature/tententen_budokan" },
+  { artist: "Ave Mujica", title: "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」", date: "2027-02-27", open: "17:00", start: "18:00", region: "東京", city: "渋谷", venue: "duo MUSIC EXCHANGE", status: "初回盘封入申请券抽选将于2027-01-27开始", ticketPhase: "未开票", confidence: "official", source: "https://bang-dream.com/events/avemujica_anima-incorrupta/" },
+  { artist: "MyGO!!!!!", title: "ANISAMA FUKUOKA 2027", date: "2027-03-13", open: "13:30", start: "15:00", region: "福岡", city: "福岡", venue: "みずほPayPayドーム福岡", status: "dアニメストア会员最速抽选至11/29；其他先行12/4开始", ticketPhase: "最速先行", confidence: "official", source: "https://anisama.tv/2027/fukuoka/" , note: "音乐节开场/开演时间，并非艺人出演时间。" },
+  { artist: "Ave Mujica", title: "ANISAMA FUKUOKA 2027", date: "2027-03-14", open: "13:30", start: "15:00", region: "福岡", city: "福岡", venue: "みずほPayPayドーム福岡", status: "dアニメストア会员最速抽选至11/29；其他先行12/4开始", ticketPhase: "最速先行", confidence: "official", source: "https://anisama.tv/2027/fukuoka/", note: "音乐节开场/开演时间，并非艺人出演时间。" },
+  { artist: "MyGO!!!!!", title: "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」", date: "2027-04-29", open: "16:30", start: "18:00", region: "神奈川", city: "横浜", venue: "Kアリーナ横浜", status: "9th Single 初回盘封入申请券最速抽选至12/20", ticketPhase: "最速先行", confidence: "official", source: "https://bang-dream.com/events/mygo_10th/" },
+  { artist: "MyGO!!!!!", title: "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」", date: "2027-04-30", open: "17:00", start: "18:30", region: "神奈川", city: "横浜", venue: "Kアリーナ横浜", status: "9th Single 初回盘封入申请券最速抽选至12/20", ticketPhase: "最速先行", confidence: "official", source: "https://bang-dream.com/events/mygo_10th/" }
+]);
+
 const zutomayoHallTourDates = [
   ["2027-01-15", "17:00", "18:00", "広島", "広島", "広島文化学園HBGホール"],
   ["2027-01-18", "17:30", "18:30", "千葉", "市川", "市川市文化会館 大ホール"], ["2027-01-19", "17:30", "18:30", "千葉", "市川", "市川市文化会館 大ホール"],
