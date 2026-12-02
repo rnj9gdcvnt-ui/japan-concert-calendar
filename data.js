@@ -7,7 +7,7 @@ const vaundyArenaTimes = {
 
 const calendarEvents = (window.__CONCERT_EVENT_CHUNKS || [])
   .flat()
-  .filter((event) => event.date >= "2026-11-27" && event.date <= "2027-11-27")
+  .filter((event) => event.date >= "2026-12-02" && event.date <= "2027-12-02")
   .map((event) => {
     if (event.artist === "YOASOBI" && event.date <= "2026-12-06") {
       return {
@@ -35,6 +35,14 @@ const calendarEvents = (window.__CONCERT_EVENT_CHUNKS || [])
         start,
         status: "ぴあ独占先行已结束；后续票务见官方页",
         source: "https://vaundy.jp/news/detail/11145",
+        ticketPhase: "一轮结束"
+      };
+    }
+
+    if (event.title === "ANISAMA FUKUOKA 2027") {
+      return {
+        ...event,
+        status: "dアニメストア会员最速抽选已于11/29截止；下一轮先行12/4开始",
         ticketPhase: "一轮结束"
       };
     }
